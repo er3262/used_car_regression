@@ -1,0 +1,3 @@
+Strategy,Cars_Purchased,Money_Losing_Purchases,Total_Actual_Profit
+Baseline,14,10,-6000
+Model 2,17,6,15800
